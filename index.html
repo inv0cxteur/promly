@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Promly — les vraies bonnes promos Amazon</title>
-<meta name="description" content="Promly, l'extension Chrome qui repère les vraies bonnes promos Amazon : réductions vérifiées et triées par la qualité des avis.">
+<meta name="description" content="Promly, l'extension Chrome qui repère les vraies bonnes promos Amazon : réductions notées et triées par la qualité des avis.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Promly — les vraies bonnes promos Amazon">
 <meta property="og:description" content="L'extension Chrome gratuite qui repère les vraies bonnes affaires Amazon et écarte les fausses promos. Vérifié par les avis.">
@@ -72,6 +72,9 @@
   .nav-cta{font-weight:700;font-size:14px;padding:11px 20px;border-radius:30px;
     background:linear-gradient(180deg,var(--orange2),var(--orange));color:#201400;
     box-shadow:0 8px 24px rgba(255,159,28,.3);transition:transform .2s}
+  .nav-plans{font-weight:600;font-size:14px;color:var(--ink)}.nav-plans:hover{color:var(--orange2)}
+  .hero-plans{margin-top:24px;font-size:15px;color:var(--orange2);text-decoration:underline;text-underline-offset:4px}
+  @media(max-width:620px){.nav-plans{display:none}}
   .nav-cta:hover{transform:translateY(-2px)}
 
   /* hero */
@@ -246,7 +249,7 @@
 <link rel="canonical" href="https://inv0cxteur.github.io/promly/">
 <meta name="theme-color" content="#0b0f14">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Promly","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Extension Chrome gratuite qui repère les vraies bonnes promos Amazon : réductions vérifiées et triées selon la qualité des avis clients.","url":"https://inv0cxteur.github.io/promly/","image":"https://inv0cxteur.github.io/promly/og.png","inLanguage":["fr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Promly","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","description":"Extension Chrome gratuite qui repère les vraies bonnes promos Amazon : réductions notées et triées selon la qualité des avis clients.","url":"https://inv0cxteur.github.io/promly/","image":"https://inv0cxteur.github.io/promly/og.png","inLanguage":["fr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 </script>
 </head>
 <body>
@@ -268,6 +271,7 @@
     <div class="logo"><img src="data:image/png;base64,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" alt="Promly"> <b>Prom<em>ly</em></b></div>
     <div class="nav-right">
       <button id="langtg" class="langtg" type="button" aria-label="Changer de langue">EN</button>
+      <a class="nav-plans" href="bons-plans.html" data-i18n="nav.deals">Bons plans</a>
       <a class="nav-cta" href="#waitlist" data-install data-i18n="nav.cta">Ajouter à Chrome</a>
     </div>
   </nav>
@@ -286,6 +290,7 @@
       <span class="tb"><span class="ic">✓</span> <b data-i18n="trust.data">Données privées</b></span>
       <span class="tb"><span class="ic">✓</span> <span data-i18n="trust.oneclick">Installation en 1 clic</span></span>
     </div>
+    <a class="hero-plans" href="bons-plans.html" data-i18n="hero.deals">Voir les bons plans du moment</a>
   </header>
 </div>
 
@@ -297,7 +302,7 @@
       <div class="col bad reveal">
         <h3 data-i18n="cmp.bad.h3">😤 Sans Promly</h3>
         <ul>
-          <li><span>✕</span> <span data-i18n="cmp.bad.1">Tu tombes sur des « -70% » calculés sur un prix gonflé.</span></li>
+          <li><span>✕</span> <span data-i18n="cmp.bad.1">Tu tombes sur des « -70% » qui ne disent rien de la qualité du produit.</span></li>
           <li><span>✕</span> <span data-i18n="cmp.bad.2">Tu achètes un produit soldé… mal noté, bourré d'avis négatifs.</span></li>
           <li><span>✕</span> <span data-i18n="cmp.bad.3">Tu rates les coupons cachés sur la page.</span></li>
           <li><span>✕</span> <span data-i18n="cmp.bad.4">Tu passes des heures à comparer prix et avis à la main.</span></li>
@@ -306,7 +311,7 @@
       <div class="col good reveal">
         <h3 data-i18n="cmp.good.h3">😎 Avec Promly</h3>
         <ul>
-          <li><span>✓</span> <span data-i18n="cmp.good.1">Tu vois la vraie réduction, calculée honnêtement.</span></li>
+          <li><span>✓</span> <span data-i18n="cmp.good.1">Tu vois la réduction affichée, croisée avec la note et les avis.</span></li>
           <li><span>✓</span> <span data-i18n="cmp.good.2">Seules les offres bien notées et fiables remontent.</span></li>
           <li><span>✓</span> <span data-i18n="cmp.good.3">Les coupons disponibles sont repérés pour toi.</span></li>
           <li><span>✓</span> <span data-i18n="cmp.good.4">Tout est trié automatiquement, zéro effort.</span></li>
@@ -322,7 +327,7 @@
     <h2 class="reveal" data-i18n="shw.h2">Toutes tes bonnes affaires, réunies.</h2>
     <p class="lead reveal" data-i18n="shw.lead">Promly range les meilleures promos dans un tableau de bord clair, trié par qualité. Tu vois l'essentiel sans effort.</p>
     <div class="shot reveal">
-      <div class="winbar"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="addr">Promly · mes promos</span></div>
+      <div class="winbar"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="addr">Promly · mes promos (exemple)</span></div>
       <div class="shotbody">
         <div class="shotgrid">
           <div class="pcard"><div class="pthumb" style="background:radial-gradient(120% 120% at 50% 0%,#6f8dfb,#4b63c9)"><div class="sil"></div><span class="pd hot">-62%</span><span class="ps top">TOP</span></div><div class="pbody"><div class="ptitle" data-i18n="p1.t">Casque audio sans fil réduction de bruit</div><div class="pstars">★★★★½ <small data-i18n="p1.r">4,6 · 3 240 avis</small></div><div class="pprice">39,99 €<s>104,99 €</s></div><span class="pcoupon">🏷️ Coupon -10%</span></div></div>
@@ -339,10 +344,10 @@
   <div class="wrap">
     <p class="eyebrow reveal" data-i18n="why.eyebrow">Pourquoi Promly</p>
     <h2 class="reveal" data-i18n-html="why.h2">Toutes les extensions montrent des promos.<br>Promly montre les bonnes.</h2>
-    <p class="lead reveal" data-i18n="why.lead">Une grosse réduction ne vaut rien si le produit est mauvais ou si le prix barré est gonflé. Promly croise la remise, la note et le nombre d'avis pour faire remonter ce qui vaut vraiment le coup.</p>
+    <p class="lead reveal" data-i18n="why.lead">Une grosse réduction ne vaut rien si le produit est mauvais. Promly croise la remise, la note et le nombre d'avis pour faire remonter ce qui vaut vraiment le coup.</p>
     <div class="feat">
       <div class="card3d reveal"><div class="ic">🛡️</div><h3 data-i18n="f1.h">Achète sans te tromper</h3><p data-i18n="f1.p">Promly note chaque offre en croisant réduction, avis et fiabilité. Les pièges sont écartés — tu ne gardes que ce qui vaut vraiment le coup.</p></div>
-      <div class="card3d reveal"><div class="ic">💸</div><h3 data-i18n="f2.h">Économise pour de vrai</h3><p data-i18n="f2.p">Vraie remise calculée sur le prix barré, coupons cachés détectés : tu paies le juste prix, pas le prix « barré » marketing.</p></div>
+      <div class="card3d reveal"><div class="ic">💸</div><h3 data-i18n="f2.h">Économise pour de vrai</h3><p data-i18n="f2.p">Remise en pourcentage sur chaque produit et coupons visibles repérés : tu compares en un coup d'œil.</p></div>
       <div class="card3d reveal"><div class="ic">⚡</div><h3 data-i18n="f3.h">Gagne un temps fou</h3><p data-i18n="f3.p">Fini de comparer prix et avis à la main. Promly réunit les meilleures affaires dans un tableau de bord clair, trié pour toi.</p></div>
     </div>
   </div>
@@ -394,7 +399,7 @@
     <p class="eyebrow reveal" data-i18n="faq.eyebrow">On répond à tes doutes</p>
     <h2 class="reveal" data-i18n="faq.h2">Les questions que tout le monde se pose.</h2>
     <div class="faq">
-      <details class="reveal" open><summary data-i18n="faq.q1">C'est vraiment gratuit ?</summary><p data-i18n="faq.a1">Oui, 100% gratuit et sans inscription. Tu l'installes, tu l'utilises, point. Promly se finance via le programme d'affiliation Amazon, sans aucun surcoût pour toi.</p></details>
+      <details class="reveal" open><summary data-i18n="faq.q1">C'est vraiment gratuit ?</summary><p data-i18n="faq.a1">Oui, 100% gratuit et sans inscription. Tu l'installes, tu l'utilises, point. L'extension n'ajoute aucun lien affilié : Promly se finance avec la page Bons plans de ce site, sans surcoût pour toi.</p></details>
       <details class="reveal"><summary data-i18n="faq.q2">Comment Promly sait qu'une promo est « bonne » ?</summary><p data-i18n="faq.a2">Chaque offre reçoit un score qui croise le pourcentage de réduction, la note moyenne du produit et le nombre d'avis. Une grosse remise sur un produit mal noté ou sans avis est automatiquement rétrogradée.</p></details>
       <details class="reveal"><summary data-i18n="faq.q3">Mes données sont-elles en sécurité ?</summary><p data-i18n="faq.a3">Totalement. Promly lit seulement les pages Amazon que tu consultes, et stocke tes trouvailles localement sur ton appareil. Aucune donnée personnelle collectée, rien n'est envoyé ailleurs.</p></details>
       <details class="reveal"><summary data-i18n="faq.q4">Ça marche sur quoi ?</summary><p data-i18n="faq.a4">Sur Google Chrome, pour Amazon.fr et Amazon.com. L'installation prend 10 secondes et ne demande aucune configuration.</p></details>
@@ -437,7 +442,7 @@
       Promly n'est pas affilié à, ni approuvé par, Amazon au-delà de ce programme.
     </div>
     <div class="logo" style="font-size:17px;margin-bottom:8px"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEoUlEQVRYhcWXWWxUVRjHf+feO1uHtjDVFgqthZayIzUQy5ZiAgJCTEwEHyDGwAOLASUxxu3VGARexLcCiSEhYipxAQkiD1BAliDIUoQWSiClYZnSZaadzsw9nw/T6Xo7UqjwTb7Mne+ce/7/853z/+YcRTcrnDorG6yNolgCjFXgZxBMIKzgOnAAiW+/cfHk/WSbSj6MnjJnmVJqJ5A+GKAprEVgVe3FyopOAqOnzFmmYG93Qv+ziSi1vPZiZYUqnDorW4uqeQYz723NpmUUWVqzEeRZgwNk2FG9wRLRS59d5nubLLUEChXynAhQZCEy5LnBQ7qFDBw+yy8snGAz46U4t4KK3WfcNLQ+2TKq/PEzHotBlh/mFWuWTNaUFcWxDA2S8NaoZu85N9srvQTDxkAJTO+XwLA0ePsVxeJJQkmexlBdoD2cxHcoIuw45WXH6TRaIo+XEZU3zplAcY7ix7WKTJ+kBHWKN7UJ5X/62XXGTyiaOiMGIjj5ujJFpo/O3zX3bA5djtEel0R1T/all4uQ6dF8NK+R4+/Xsa60EUtpRwxEsKQfCXpdybjw9+04i7a1ELNh/kST79e4egB2kdFdLkLAp/n0tQYKhkX5+LcXBpaBfX91sT51I0bMTrxwvNpOCeqUmbkF4X4zYIgITv77FZtLdRoQ3iyxyAsolIK1ZaYzqMNSJONn73gcMUQENbLo5X5V8PpExa53AWxs26apVRNIk5Qb8dZDOFajaGwThvk0swtirK7IoTrodsSwJEUhOnRFuHAHpo0STAWBNJxnKUIwDOsrvJyoNbHzsmjzePFFInAwiK0Fy9Ao1VeaKnfMlJSFaP4E+O691PoPhoSybzzU5+cSLilEzC7pKVvjPnsT97V63KanDwlDSP05fFU4f7sf2XXE1le4qc/PJTR9bA9wAK/XS+7imUTHjyCuY33G71cF3f2znyAYxlH/tx7CiVqDcElhn+x5LRc/r/yAE2u+IDp9DDYa0XZvFfwnPhfuKEo3m3x50KQ50pNIZY1Cjwr0mbnLNNnzzjrmFoxj04E9iGlgjwygte4xttFHPv14qF349qjBq1vcbDviojmSiAdboc3nA6Dqw6/YvHA5hlKUv7WKN4qnsnH/bvZeOg2ATvf2WcaUKnCyR2HY8ofFjpN+Vpe2k+mJ4otEaAV+uXqeTbMXsmDsZCZlj+TzwxWUnz3ateFaIgnYbphPdB5IEtl6xEPA50LHGlAzNZ8c+gHLMNgwcwFfHzvA1sqDnf1V3Masa0Bh0B1TZeePa0ae7kSsDSFaPJxIaREAE17M5eqDuz36eE5V4752D1N6yLDZ9GdmLQeGPw0BBIyHzahIDD1iKA/aQp1NKm7jOXMD9z/1GL0vHkKVJbbsRzHtqQh0DOy+Vo/ren1itw/xYoQiibSLQkkSs1v6Ub+qnJzCbG0N3sWkE0AEOqqecj72N7nEKDLD4Udhf0agWpBlg3o1c6j73XmKkhX362rOmQCtLQ1V/oyhVxAWAZ5BI+FsTSKsCN69uQ/ATEZbWxqrMvxZO7XSERGV3nFdc/4PHbiFQF1WivJ2rJWN9TXnkg3/Au8LBPnFukX2AAAAAElFTkSuQmCC" style="width:26px;height:26px;border-radius:7px" alt=""> <b>Prom<em>ly</em></b></div>
-    © 2026 Promly · <a href="privacy.html" data-i18n="footer.privacy">Confidentialité</a> · <a href="mailto:tomdvlle@proton.me" data-i18n="footer.contact">Contact</a>
+    © 2026 Promly · <a href="bons-plans.html" data-i18n="footer.deals">Bons plans</a> · <a href="privacy.html" data-i18n="footer.privacy">Confidentialité</a> · <a href="mailto:tomdvlle@proton.me" data-i18n="footer.contact">Contact</a>
   </div>
 </footer>
 </div>
@@ -568,7 +573,7 @@
 /* ---------- Multilingue FR / EN + liste d'attente ---------- */
 (function(){
   var EN={
-    "nav.cta":"Add to Chrome",
+    "nav.cta":"Add to Chrome","nav.deals":"Deals","hero.deals":"See current deals (in French)","footer.deals":"Deals",
     "hero.pill":"The free Chrome extension for Amazon",
     "hero.h1":"Stop paying for<br><span class=\"grad\">fake deals</span>.",
     "hero.sub":"Promly spots the real deals on Amazon in real time and filters out the fake discounts. See what's actually worth it at a glance — and save without thinking about it.",
@@ -576,12 +581,12 @@
     "trust.free":"100% free","trust.signup":"No signup","trust.data":"Private data","trust.oneclick":"1-click install",
     "cmp.eyebrow":"The difference","cmp.h2":"Amazon is a minefield.<br>Promly is your detector.",
     "cmp.bad.h3":"😤 Without Promly",
-    "cmp.bad.1":"You stumble on “-70%” calculated from an inflated price.",
+    "cmp.bad.1":"You stumble on “-70%” tags that say nothing about product quality.",
     "cmp.bad.2":"You buy a discounted product… badly rated, full of negative reviews.",
     "cmp.bad.3":"You miss the coupons hidden on the page.",
     "cmp.bad.4":"You spend hours comparing prices and reviews by hand.",
     "cmp.good.h3":"😎 With Promly",
-    "cmp.good.1":"You see the real discount, honestly calculated.",
+    "cmp.good.1":"You see the advertised discount, weighed against ratings and reviews.",
     "cmp.good.2":"Only well-rated, reliable deals rise to the top.",
     "cmp.good.3":"Available coupons are spotted for you.",
     "cmp.good.4":"Everything is sorted automatically, zero effort.",
@@ -593,9 +598,9 @@
     "p4.t":"25Kpa cordless stick vacuum","p4.r":"4.7 · 5,120 reviews",
     "tag.good":"GOOD","tag.meh":"MEDIUM","tag.check":"CHECK",
     "why.eyebrow":"Why Promly","why.h2":"Every extension shows deals.<br>Promly shows the good ones.",
-    "why.lead":"A big discount is worthless if the product is bad or the original price is inflated. Promly cross-checks the discount, the rating and the number of reviews to surface what's actually worth it.",
+    "why.lead":"A big discount is worthless if the product is bad. Promly cross-checks the discount, the rating and the number of reviews to surface what's actually worth it.",
     "f1.h":"Buy without getting fooled","f1.p":"Promly scores each deal by cross-checking discount, reviews and reliability. Traps are filtered out — you only keep what's truly worth it.",
-    "f2.h":"Actually save money","f2.p":"Real discount computed from the crossed-out price, hidden coupons detected: you pay the fair price, not the marketing “was” price.",
+    "f2.h":"Actually save money","f2.p":"Percentage off on every product and visible coupons spotted: you compare at a glance.",
     "f3.h":"Save tons of time","f3.p":"No more comparing prices and reviews by hand. Promly gathers the best deals into one clean dashboard, sorted for you.",
     "how.eyebrow":"How it works","how.h2":"Three steps, zero effort.",
     "s1.h":"Search on Amazon","s1.p":"Search like you normally would. Promly spots and badges the deals in real time.",
@@ -612,7 +617,7 @@
     "wl.ph":"you@email.com","wl.btn":"Notify me",
     "wl.ok":"Thanks! We'll let you know at launch. 🎉","wl.err":"Oops, try again in a moment.","wl.sending":"Sending…",
     "faq.eyebrow":"Your questions, answered","faq.h2":"The questions everyone asks.",
-    "faq.q1":"Is it really free?","faq.a1":"Yes, 100% free and no signup. Install it, use it, done. Promly is funded through the Amazon affiliate program, at no extra cost to you.",
+    "faq.q1":"Is it really free?","faq.a1":"Yes, 100% free and no signup. Install it, use it, done. The extension adds no affiliate links: Promly is funded by this site's Deals page, at no extra cost to you.",
     "faq.q2":"How does Promly know a deal is “good”?","faq.a2":"Each deal gets a score crossing the discount percentage, the product's average rating and the number of reviews. A big discount on a poorly-rated or review-less product is automatically downgraded.",
     "faq.q3":"Is my data safe?","faq.a3":"Completely. Promly only reads the Amazon pages you visit, and stores your finds locally on your device. No personal data collected, nothing sent anywhere.",
     "faq.q4":"What does it work on?","faq.a4":"On Google Chrome, for Amazon.fr and Amazon.com. Installation takes 10 seconds and needs zero configuration.",
@@ -656,7 +661,7 @@
     fr:"Merci pour ton inscription à Promly ! 🎉\n\n"+
        "L'extension arrive très bientôt sur le Chrome Web Store. Tu recevras un email dès qu'elle sera disponible, et tu feras partie des premiers à l'installer.\n\n"+
        "Promly, c'est l'extension Chrome gratuite qui repère les vraies bonnes promos Amazon :\n"+
-       "- la vraie réduction, calculée sur le prix barré\n"+
+       "- la réduction en pourcentage sur chaque produit\n"+
        "- un score qualité qui croise la remise, la note et le nombre d'avis\n"+
        "- les coupons disponibles repérés pour toi\n\n"+
        "En attendant le lancement, teste le simulateur de score sur https://inv0cxteur.github.io/promly/ et envoie le lien à un ami qui achète sur Amazon : plus on est nombreux au lancement, mieux c'est.\n\n"+
@@ -665,7 +670,7 @@
     en:"Thanks for signing up for Promly! 🎉\n\n"+
        "The extension is coming to the Chrome Web Store very soon. You'll get an email the moment it's available, and you'll be among the first to install it.\n\n"+
        "Promly is the free Chrome extension that spots the real deals on Amazon:\n"+
-       "- the real discount, computed from the crossed-out price\n"+
+       "- the percentage off on every product\n"+
        "- a quality score crossing discount, rating and number of reviews\n"+
        "- available coupons spotted for you\n\n"+
        "Until launch, try the score simulator at https://inv0cxteur.github.io/promly/ and send the link to a friend who shops on Amazon.\n\n"+
