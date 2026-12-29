@@ -227,11 +227,16 @@
   .langtg{background:var(--glass);border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:13px;width:44px;height:38px;border-radius:30px;cursor:pointer;backdrop-filter:blur(8px);transition:border-color .2s}
   .langtg:hover{border-color:rgba(255,255,255,.3)}
 
-  /* liste d'attente */
+  /* rappel pour les visiteurs sur téléphone */
+  .waitlist .lead+.btn{margin-top:24px}
+  .is-phone .nav-cta{white-space:nowrap;font-size:13px;padding:10px 14px}
+  .onphone{display:none;margin-top:22px;text-align:center}
+  .is-phone .onphone{display:block}
+  .onphone p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+  /* bloc installation */
   .waitlist{max-width:620px;margin:0 auto;text-align:center;background:var(--glass);border:1px solid var(--line);border-radius:26px;padding:48px 34px;backdrop-filter:blur(10px)}
   .waitlist h2{margin-bottom:12px}
   .waitlist{scroll-margin-top:100px}
-  .wl-form{display:flex;gap:10px;max-width:440px;margin:26px auto 0}
   .wl-form input{flex:1;height:52px;border-radius:30px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);padding:0 20px;font-size:15px;outline:none;transition:border-color .2s,box-shadow .2s}
   .wl-form input::placeholder{color:var(--muted)}
   .wl-form input:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,159,28,.18)}
@@ -261,7 +266,7 @@
 <div class="installbar" id="ibar">
   <div class="ib-in">
     <span class="lg">Prom<em>ly</em></span>
-    <a class="btn btn-main" href="#waitlist" data-install data-i18n="cta.install">＋ Installer gratuitement</a>
+    <a class="btn btn-main" href="https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop" target="_blank" rel="noopener" data-install data-i18n="cta.install">＋ Installer gratuitement</a>
   </div>
 </div>
 
@@ -272,7 +277,7 @@
     <div class="nav-right">
       <button id="langtg" class="langtg" type="button" aria-label="Changer de langue">EN</button>
       <a class="nav-plans" href="bons-plans.html" data-i18n="nav.deals">Bons plans</a>
-      <a class="nav-cta" href="#waitlist" data-install data-i18n="nav.cta">Ajouter à Chrome</a>
+      <a class="nav-cta" href="https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop" target="_blank" rel="noopener" data-install data-i18n="nav.cta">Ajouter à Chrome</a>
     </div>
   </nav>
 
@@ -281,9 +286,10 @@
     <h1 class="reveal" data-i18n-html="hero.h1">Arrête de payer<br>les <span class="grad">fausses promos</span>.</h1>
     <p class="sub reveal" data-i18n="hero.sub">Promly repère en temps réel les vraies bonnes affaires sur Amazon et écarte les réductions bidon. Tu vois en un coup d'œil ce qui vaut vraiment le coup — et tu économises sans y penser.</p>
     <div class="cta-row reveal">
-      <a class="btn btn-main" href="#waitlist" data-install data-i18n="cta.install">＋ Installer gratuitement</a>
+      <a class="btn btn-main" href="https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop" target="_blank" rel="noopener" data-install data-i18n="cta.install">＋ Installer gratuitement</a>
       <a class="btn btn-ghost" href="#how" data-i18n="cta.how">Voir comment ça marche</a>
     </div>
+    <div class="onphone reveal"><p data-i18n="ph.txt">Tu es sur téléphone ? Promly s'installe sur ordinateur.</p><button class="btn btn-ghost" type="button" data-share data-i18n="ph.btn">M'envoyer le lien</button></div>
     <div class="trust reveal">
       <span class="tb"><span class="ic">✓</span> <b data-i18n="trust.free">100% gratuit</b></span>
       <span class="tb"><span class="ic">✓</span> <b data-i18n="trust.signup">Sans inscription</b></span>
@@ -410,15 +416,11 @@
 <section>
   <div class="wrap">
     <div class="waitlist reveal" id="waitlist">
-      <p class="eyebrow" data-i18n="wl.eyebrow">Lancement bientôt</p>
-      <h2 data-i18n="wl.h2">Sois prévenu dès la sortie.</h2>
-      <p class="lead" data-i18n="wl.sub">Laisse ton email, on te prévient dès que Promly est dispo sur le Chrome Web Store. Zéro spam.</p>
-      <form id="wform" class="wl-form">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-        <input type="email" name="email" required placeholder="ton@email.com" data-i18n-ph="wl.ph" autocomplete="email">
-        <button class="btn btn-main" type="submit" data-i18n="wl.btn">Préviens-moi</button>
-      </form>
-      <p id="wmsg" class="wl-msg"></p>
+      <p class="eyebrow" data-i18n="wl.eyebrow">Disponible maintenant</p>
+      <h2 data-i18n="wl.h2">Promly est sur le Chrome Web Store.</h2>
+      <p class="lead" data-i18n="wl.sub">Ajoute-le à Chrome, ouvre Amazon, et les bonnes promos ressortent toutes seules.</p>
+      <a class="btn btn-main" href="https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop" target="_blank" rel="noopener" data-install data-i18n="cta.install">＋ Installer gratuitement</a>
+      <div class="onphone"><p data-i18n="ph.txt">Tu es sur téléphone ? Promly s'installe sur ordinateur.</p><button class="btn btn-ghost" type="button" data-share data-i18n="ph.btn">M'envoyer le lien</button></div>
     </div>
   </div>
 </section>
@@ -427,7 +429,7 @@
   <div class="final reveal">
     <h2 data-i18n="final.h2">Arrête de payer les fausses promos.</h2>
     <p data-i18n="final.p">Installe Promly et ne vois plus que les vraies bonnes affaires Amazon, vérifiées par les avis.</p>
-    <a class="btn btn-main" href="#waitlist" data-install data-i18n="final.btn">＋ Installer Promly gratuitement</a>
+    <a class="btn btn-main" href="https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop" target="_blank" rel="noopener" data-install data-i18n="final.btn">＋ Installer Promly gratuitement</a>
     <p style="font-size:13px;color:var(--muted);margin-top:16px" data-i18n="final.small">Gratuit · sans inscription · 10 secondes</p>
   </div>
 </section>
@@ -570,7 +572,7 @@
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 })();
 
-/* ---------- Multilingue FR / EN + liste d'attente ---------- */
+/* ---------- Multilingue FR / EN + installation ---------- */
 (function(){
   var EN={
     "nav.cta":"Add to Chrome","nav.deals":"Deals","hero.deals":"See current deals (in French)","footer.deals":"Deals",
@@ -612,10 +614,9 @@
     "sc.2":"Few reviews or low rating = the deal is downgraded.",
     "sc.3":"No reviews = “to check”, never shown as a good deal.",
     "sim.title":"Try the score yourself","sim.disc":"Discount","sim.rate":"Average rating","sim.rev":"Number of reviews",
-    "wl.eyebrow":"Launching soon","wl.h2":"Be the first to know.",
-    "wl.sub":"Drop your email and we'll ping you the moment Promly hits the Chrome Web Store. No spam.",
-    "wl.ph":"you@email.com","wl.btn":"Notify me",
-    "wl.ok":"Thanks! We'll let you know at launch. 🎉","wl.err":"Oops, try again in a moment.","wl.sending":"Sending…",
+    "wl.eyebrow":"Available now","wl.h2":"Promly is on the Chrome Web Store.",
+    "wl.sub":"Add it to Chrome, open Amazon, and the good deals stand out on their own.",
+    "ph.txt":"On your phone? Promly installs on a computer.","ph.btn":"Send me the link","ph.ok":"Link copied ✓",
     "faq.eyebrow":"Your questions, answered","faq.h2":"The questions everyone asks.",
     "faq.q1":"Is it really free?","faq.a1":"Yes, 100% free and no signup. Install it, use it, done. The extension adds no affiliate links: Promly is funded by this site's Deals page, at no extra cost to you.",
     "faq.q2":"How does Promly know a deal is “good”?","faq.a2":"Each deal gets a score crossing the discount percentage, the product's average rating and the number of reviews. A big discount on a poorly-rated or review-less product is automatically downgraded.",
@@ -644,69 +645,27 @@
     try{localStorage.setItem('promly_lang',lang);}catch(e){}
   }
   capture();
-  // Messages du formulaire : absents du HTML, donc à déclarer ici pour le français.
-  FR['wl.ok']='Merci ! On te préviendra au lancement. 🎉';
-  FR['wl.err']='Oups, ça n\'a pas marché. Réessaie dans un instant.';
-  FR['wl.sending']='Envoi…';
+  FR['ph.ok']='Lien copié ✓'; // absent du HTML
   var saved='fr';try{saved=localStorage.getItem('promly_lang')||'fr';}catch(e){}
   if(saved==='en')apply('en');else apply('fr');
 
   var tg=document.getElementById('langtg');
   if(tg)tg.addEventListener('click',function(){apply(curLang==='fr'?'en':'fr');});
 
-  /* liste d'attente (FormSubmit : les inscriptions arrivent par email) */
-  var FORM_ENDPOINT="https://formsubmit.co/ajax/tomdvlle@proton.me";
-  // Email envoyé automatiquement à la personne qui s'inscrit.
-  var AUTO={
-    fr:"Merci pour ton inscription à Promly ! 🎉\n\n"+
-       "L'extension arrive très bientôt sur le Chrome Web Store. Tu recevras un email dès qu'elle sera disponible, et tu feras partie des premiers à l'installer.\n\n"+
-       "Promly, c'est l'extension Chrome gratuite qui repère les vraies bonnes promos Amazon :\n"+
-       "- la réduction en pourcentage sur chaque produit\n"+
-       "- un score qualité qui croise la remise, la note et le nombre d'avis\n"+
-       "- les coupons disponibles repérés pour toi\n\n"+
-       "En attendant le lancement, teste le simulateur de score sur https://inv0cxteur.github.io/promly/ et envoie le lien à un ami qui achète sur Amazon : plus on est nombreux au lancement, mieux c'est.\n\n"+
-       "À très vite,\nL'équipe Promly\n\n"+
-       "Tu reçois ce message parce que tu t'es inscrit sur la liste d'attente de Promly. Pour en sortir, écris-nous via le lien Contact du site.",
-    en:"Thanks for signing up for Promly! 🎉\n\n"+
-       "The extension is coming to the Chrome Web Store very soon. You'll get an email the moment it's available, and you'll be among the first to install it.\n\n"+
-       "Promly is the free Chrome extension that spots the real deals on Amazon:\n"+
-       "- the percentage off on every product\n"+
-       "- a quality score crossing discount, rating and number of reviews\n"+
-       "- available coupons spotted for you\n\n"+
-       "Until launch, try the score simulator at https://inv0cxteur.github.io/promly/ and send the link to a friend who shops on Amazon.\n\n"+
-       "See you soon,\nThe Promly team\n\n"+
-       "You're receiving this because you joined the Promly waitlist. To be removed, write to us via the Contact link on the site."
-  };
-  var f=document.getElementById('wform');
-  if(f)f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var msg=document.getElementById('wmsg'),btn=f.querySelector('button');
-    var dict=curLang==='en'?EN:FR;
-    function fail(){msg.style.color='#ff8a7a';msg.textContent=dict['wl.err'];}
-    if(f.querySelector('[name=_honey]').value){f.reset();return;} // robot
-    msg.style.color='';msg.textContent=dict['wl.sending'];btn.disabled=true;
-    fetch(FORM_ENDPOINT,{method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({email:f.querySelector('[name=email]').value,
-        _subject:'Promly — nouvelle inscription liste d\'attente',_template:'table',langue:curLang,
-        _autoresponse:AUTO[curLang]})})
-     .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
-     .then(function(x){
-       if(x.ok&&String(x.d.success)==='true'){f.reset();msg.style.color='var(--green2)';msg.textContent=dict['wl.ok'];}
-       else fail();
-     })
-     .catch(fail)
-     .then(function(){btn.disabled=false;});
+  /* téléphone : l'extension s'installe sur ordinateur, on propose d'envoyer le lien */
+  var phone=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
+  if(phone)document.documentElement.classList.add('is-phone');
+  var LINK='https://chromewebstore.google.com/detail/bmlcjkbbekfmknaedjnjamdefaggadop';
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(navigator.share){navigator.share({title:'Promly',url:LINK}).catch(function(){});return;}
+      if(!navigator.clipboard)return;
+      navigator.clipboard.writeText(LINK).then(function(){
+        var d=curLang==='en'?EN:FR;b.textContent=d['ph.ok'];
+        setTimeout(function(){b.textContent=(curLang==='en'?EN:FR)['ph.btn'];},2500);
+      }).catch(function(){});
+    });
   });
-
-  /* boutons d'installation : liste d'attente tant que l'extension n'est pas publiée */
-  var STORE_URL=""; // FILL: lien de la fiche Chrome Web Store, une fois l'extension publiée
-  var inst=document.querySelectorAll('[data-install]');
-  if(STORE_URL){
-    for(var i=0;i<inst.length;i++){inst[i].href=STORE_URL;inst[i].target='_blank';inst[i].rel='noopener';}
-  }else{
-    var fin=document.getElementById('install');if(fin)fin.style.display='none';
-  }
 })();
 
 /* ---------- Simulateur de score (même formule que l'extension) ---------- */
