@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "asin": "B0BGSQZW3Q",
+    "titre": "Cecotec Mambo Touch, robot cuiseur 3,3 L",
+    "categorie": "Cuisine",
+    "pourquoi": "Il coupe, pèse, mélange et cuit dans le même bol, avec un écran tactile et des recettes intégrées. Les avis sont plus partagés que pour les deux autres : lis-les avant de te décider.",
+    "ajout": "2026-12-30",
+    "fin": "2027-01-10"
+  },
+  {
+    "asin": "B0DXQ5QQQW",
+    "titre": "Cuisinart Mini Prep Pro, mini robot 900 ml",
+    "categorie": "Cuisine",
+    "pourquoi": "Fait pour les petites quantités : oignons, herbes, sauces, houmous. Il prend peu de place et ses pièces se lavent facilement. Trop petit pour cuisiner pour une grande tablée.",
+    "ajout": "2026-12-30",
+    "fin": "2027-01-10"
+  },
+  {
+    "asin": "B0CVBG4NDC",
+    "titre": "Moulinex Bake Essential, robot pâtissier 4,8 L",
+    "categorie": "Cuisine",
+    "pourquoi": "Un robot pâtissier complet : bol inox de 4,8 litres, fouet, batteur et crochet pour pétrir. Le hachoir à viande est fourni, alors qu'il est souvent vendu à part.",
+    "ajout": "2026-12-30",
+    "fin": "2027-01-10"
+  }
+]
